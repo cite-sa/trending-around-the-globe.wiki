@@ -1,6 +1,7 @@
 # Trending Around the Globe Web Tool
 ## Introduction
 Social networks are a priceless source of information when it comes to what is of interest to the public, in a wide range of areas, professional, political, and educational, etc. In this project we bring together geospatial visualisation with social network content, expressed via Twitter’s trends. 
+
 This tool showcases its functionality via Twitter’s limited public API enabling city planners, policy makers and individuals alike, to comprehend the local, regional and global interests of the public through a visualized world.
 
 ## Technical Details
