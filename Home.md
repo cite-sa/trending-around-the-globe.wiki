@@ -1,0 +1,22 @@
+# Trending Around the Globe Web Tool
+## Introduction
+Social networks are a priceless source of information when it comes to what is of interest to the public, in a wide range of areas, professional, political, and educational, etc. In this project we bring together geospatial visualisation with social network content, expressed via Twitter’s trends. 
+This tool showcases its functionality via Twitter’s limited public API enabling city planners, policy makers and individuals alike, to comprehend the local, regional and global interests of the public through a visualized world.
+
+## Technical Details
+The tool consists of a web application and a web service developed using the Jersey framework. It is based on the NASA Web World Wind tool for the globe visualization exploiting its javascript API.
+Twitter’s public API is used by a service responsible for harvesting twitter’s trends for all the available locations which are stored in a MongoDB NoSQL database.
+
+## Demo Video
+A demo video which showcases the functionality and usage of the tool is available in the following link:
+<to be added>
+
+## Access Details
+The tool can be accessed using the url: <to be added>
+
+## License
+“Trending Around the Globe” is an open source tool licensed under the <to be added>
+
+
+
+
