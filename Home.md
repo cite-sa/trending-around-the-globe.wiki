@@ -1,4 +1,4 @@
-![trending_logo](http://trending.vhosts.cite.gr/nasa-www-ui/images/logos/TAtG_logo%20(h50).png)
+![trending_logo](http://trending.vhosts.cite.gr/nasa-www-ui/images/logos/TAtG_logo%20(h100).png)
 # Trending Around the Globe Web Tool
 ## Introduction
 Social networks are a priceless source of information when it comes to what is of interest to the public, in a wide range of areas, professional, political, and educational, etc. In this project we bring together geospatial visualisation with social network content, expressed via Twitter’s trends. 
