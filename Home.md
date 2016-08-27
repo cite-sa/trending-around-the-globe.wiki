@@ -1,3 +1,4 @@
+![trending_logo](http://trending.vhosts.cite.gr/nasa-www-ui/images/logos/TAtG_logo%20(h50).png)
 # Trending Around the Globe Web Tool
 ## Introduction
 Social networks are a priceless source of information when it comes to what is of interest to the public, in a wide range of areas, professional, political, and educational, etc. In this project we bring together geospatial visualisation with social network content, expressed via Twitter’s trends. 
@@ -13,7 +14,7 @@ A demo video which showcases the functionality and usage of the tool is availabl
 <to be added>
 
 ## Access Details
-The tool can be accessed using the url: <to be added>
+The tool can be accessed at: [http://trending.cite.gr/nasa-www-ui/index.html](http://trending.cite.gr/nasa-www-ui/index.html)
 
 ## License
 “Trending Around the Globe” is an open source tool licensed under the <to be added>
