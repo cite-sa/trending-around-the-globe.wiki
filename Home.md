@@ -16,6 +16,14 @@ A demo video which showcases the functionality and usage of the tool is availabl
 ## Access Details
 The tool can be accessed at: [http://trending.cite.gr/nasa-www-ui/index.html](http://trending.cite.gr/nasa-www-ui/index.html)
 
+## Screenshots
+Some screenshots of the application can be seen below:
+![app-main](https://www.dropbox.com/s/1ugs14p9p2z1tb0/tag-main.png?dl=0)
+
+![app-search_function](https://www.dropbox.com/s/e7afiquazkfojmx/tag-search_city_trends.png?dl=0)
+
+![trends-countries](https://www.dropbox.com/s/n7xnqrkvlkhxmso/tag-trends_cities-uk.png?dl=0)
+
 ## License
 “Trending Around the Globe” is an open source tool licensed under the <to be added>
 
