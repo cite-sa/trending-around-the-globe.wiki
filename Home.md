@@ -9,14 +9,14 @@ This tool showcases its functionality via Twitter’s limited public API enablin
 The tool consists of a web application and a web service developed using the Jersey<sup>1</sup> framework. It is based on the NASA Web World Wind<sup>2</sup> tool for the globe visualisation exploiting its javascript API.
 Twitter’s public API is used by a service responsible for harvesting twitter’s trends for all the available locations which are stored in a MongoDB<sup>3</sup> NoSQL database.
 
+## Access Details
+The tool can be accessed at: [http://trending.cite.gr/nasa-www-ui/index.html](http://trending.cite.gr/nasa-www-ui/index.html)
+
 ## Demo Video
 A demo video which showcases the functionality and usage of the tool is available in the following link:
 [https://www.dropbox.com/s/mxyyyqrnetie997/trending-video.swf?dl=0](https://www.dropbox.com/s/mxyyyqrnetie997/trending-video.swf?dl=0)
 
 (Download the video and use any web browser to view it)
-
-## Access Details
-The tool can be accessed at: [http://trending.cite.gr/nasa-www-ui/index.html](http://trending.cite.gr/nasa-www-ui/index.html)
 
 ## Screenshots
 Some screenshots of the application can be seen below:
