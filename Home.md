@@ -12,7 +12,8 @@ Twitterâ€™s public API is used by a service responsible for harvesting twitterâ€
 ## Demo Video
 A demo video which showcases the functionality and usage of the tool is available in the following link:
 [https://www.dropbox.com/s/mxyyyqrnetie997/trending-video.swf?dl=0](https://www.dropbox.com/s/mxyyyqrnetie997/trending-video.swf?dl=0)
-(The video can be viewed using any web browser)
+
+(Download the video and use any web browser to view it)
 
 ## Access Details
 The tool can be accessed at: [http://trending.cite.gr/nasa-www-ui/index.html](http://trending.cite.gr/nasa-www-ui/index.html)
