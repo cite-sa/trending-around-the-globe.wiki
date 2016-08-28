@@ -18,6 +18,7 @@ The tool can be accessed at: [http://trending.cite.gr/nasa-www-ui/index.html](ht
 
 ## Screenshots
 Some screenshots of the application can be seen below:
+
 ![app-main](https://www.dropbox.com/s/1ugs14p9p2z1tb0/tag-main.png?dl=0)
 
 ![app-search_function](https://www.dropbox.com/s/e7afiquazkfojmx/tag-search_city_trends.png?dl=0)
