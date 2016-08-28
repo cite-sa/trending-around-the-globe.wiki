@@ -19,11 +19,13 @@ The tool can be accessed at: [http://trending.cite.gr/nasa-www-ui/index.html](ht
 ## Screenshots
 Some screenshots of the application can be seen below:
 
-![app-main](https://www.dropbox.com/s/1ugs14p9p2z1tb0/tag-main.png?dl=0)
+![app-main](https://github.com/cite-sa/trending-around-the-globe/blob/master/tag-main.png)
 
-![app-search_function](https://www.dropbox.com/s/e7afiquazkfojmx/tag-search_city_trends.png?dl=0)
+![app-search_function](https://github.com/cite-sa/trending-around-the-globe/blob/master/tag-search_city_trends.png)
 
-![trends-countries](https://www.dropbox.com/s/n7xnqrkvlkhxmso/tag-trends_cities-uk.png?dl=0)
+![trends-countries](https://github.com/cite-sa/trending-around-the-globe/blob/master/tag-trends_cities-uk.png)
+
+![athens-trends](https://github.com/cite-sa/trending-around-the-globe/blob/master/tag-athens_trends.png)
 
 ## License
 “Trending Around the Globe” is an open source tool licensed under the <to be added>
