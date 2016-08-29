@@ -14,7 +14,7 @@ The tool can be accessed at: [http://trending.cite.gr/nasa-www-ui/index.html](ht
 
 ## Demo Video
 A demo video which showcases the functionality and usage of the tool is available in the following link:
-[http://trending.vhosts.cite.gr/nasa-www-ui/video/demo-video.m4v](http://trending.vhosts.cite.gr/nasa-www-ui/video/demo-video.m4v)
+[http://trending.cite.gr/nasa-www-ui/video/demo-video.m4v](http://trending.cite.gr/nasa-www-ui/video/demo-video.m4v)
 
 ## Screenshots
 Some screenshots of the application can be seen below:
