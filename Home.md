@@ -28,7 +28,7 @@ Some screenshots of the application can be seen below:
 ![athens-trends](https://github.com/cite-sa/trending-around-the-globe/blob/master/tag-athens_trends.png)
 
 ## License
-“Trending Around the Globe” is an open source tool licensed under the <to be added>
+“Trending Around the Globe” is an open source tool licensed under the EUPL v1.1 license ([http://ec.europa.eu/idabc/eupl.html](http://ec.europa.eu/idabc/eupl.html))
 
 ## References
 1. Jersey framework: [https://jersey.java.net](https://jersey.java.net/)
