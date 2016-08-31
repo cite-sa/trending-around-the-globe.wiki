@@ -33,5 +33,5 @@ Some screenshots of the application can be seen below:
 ## References
 1. Jersey framework: [https://jersey.java.net](https://jersey.java.net/)
 2. NASA Web World Wind: [https://webworldwind.org](https://webworldwind.org/)
-3. MongoDB: [https://webworldwind.org](https://webworldwind.org/)
+3. MongoDB: [https://www.mongodb.com/](https://www.mongodb.com/)
 
